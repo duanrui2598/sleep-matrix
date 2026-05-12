@@ -1,0 +1,5 @@
+.DS_Store
+.claude/
+.agents/
+*.tmp
+.DS_Store

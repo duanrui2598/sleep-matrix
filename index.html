@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全屋睡眠矩阵 · 产品详情页</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+    background:#f1efea;color:#0a0a0b;
+    min-height:100vh;display:flex;align-items:center;justify-content:center;
+  }
+  .wrap{max-width:700px;padding:6vh 6vw;text-align:center}
+  h1{
+    font-family:"Noto Serif SC",source-han-serif-sc,serif;
+    font-size:min(10vw,48px);font-weight:900;line-height:1.1;
+    margin-bottom:2vh;
+  }
+  h2{
+    font-weight:400;font-size:min(5vw,22px);opacity:.6;
+    margin-bottom:8vh;line-height:1.5;
+  }
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:3vh 3vw}
+  @media(max-width:500px){.cards{grid-template-columns:1fr}}
+  a.card{
+    display:flex;flex-direction:column;align-items:center;gap:2vh;
+    padding:4vh 3vw;text-decoration:none;border:1px solid rgba(0,0,0,.15);
+    transition:all .25s ease;background:rgba(255,255,255,.4);
+  }
+  a.card:hover{background:rgba(255,255,255,.8);border-color:rgba(0,0,0,.35)}
+  .card .emoji{font-size:48px;line-height:1}
+  .card .t{font-family:"Noto Serif SC",serif;font-size:20px;font-weight:700;color:#0a0a0b}
+  .card .d{font-size:14px;color:#666;line-height:1.5}
+  .footnote{margin-top:8vh;font-size:13px;opacity:.4;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>全屋睡眠矩阵</h1>
+  <h2>全屋舒眠 · 一站定制<br>打破非标定制与大件标品的界限</h2>
+  <div class="cards">
+    <a class="card" href="variant-magazine/index.html">
+      <span class="emoji">📰</span>
+      <span class="t">电子杂志风</span>
+      <span class="d">衬线标题 / WebGL流体背景<br>暖色调 · 墨水经典</span>
+    </a>
+    <a class="card" href="variant-swiss/index.html">
+      <span class="emoji">🔵</span>
+      <span class="t">瑞士国际主义风</span>
+      <span class="d">无衬线极细字重 / 网格背景<br>克莱因蓝 · 信息驱动</span>
+    </a>
+  </div>
+  <p class="footnote">全屋睡眠矩阵 · 2026<br>← → 翻页 · ESC 索引 · B 静态</p>
+</div>
+</body>
+</html>
